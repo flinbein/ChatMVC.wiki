@@ -12,7 +12,7 @@
 | strikethrough | Whether to strikethrough the content | `true`, `false` | ```<keybind keybind="key.chat" strikethrough="true"/>``` |
 | obfuscated | Whether to render the content obfuscated | `true`, `false` | ```<keybind keybind="key.chat" obfuscated="true"/>``` |
 | color | The color to render the content in | `black`, `dark_blue`, `dark_green`, `dark_aqua`, `dark_red`, `dark_purple`, `gold`, `gray`, `dark_gray`, `blue`, `green`, `aqua`, `red`, `light_purple`, `yellow`, `white`, `reset`, or 6-digit hexadecimal color format `#<hex>` | ```<keybind keybind="key.chat" color="#FF0000"/>``` |
-| font | Text font. See https://minecraft.fandom.com/wiki/Resource_Pack#Fonts | `minecraft:default`,`minecraft:alt` | `<keybind keybind="key.chat" font="minecraft:alt"/>` |
+| font | Text font. [See fandom wiki](https://minecraft.fandom.com/wiki/Resource_Pack#Fonts) | `minecraft:default`,`minecraft:alt` | `<keybind keybind="key.chat" font="minecraft:alt"/>` |
 | insertion | When the text is shift-clicked by a player, this string is inserted in their chat input. It does not overwrite any existing text the player was writing. This only works in chat messages. | any text | `Click <keybind keybind="key.chat" insertion="chat"/> to open chat` |
 | onclick | Allows for events to occur when the player clicks on text | `run:<command>`, `url:<url to open>`, `suggest:<command>`, `page:<page number>`, `copy:<text>`, empty | `<keybind keybind="key.chat" onclick="run:I can not open the chat"/>` |
 
