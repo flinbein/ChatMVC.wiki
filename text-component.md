@@ -37,5 +37,21 @@ Tag content can includes:
 Only one hover event is allowed per content. Hover event can be placed only at the end of the content.
 
 ## faq
-* What the difference between `<text text="value"/>` and `<text>value<text>`?
-  * no difference
+> What the difference between `<text text="value"/>` and `<text>value<text>`?
+
+No difference in this case. But "text" property can includes multiple spaces in a row that won't collapse
+
+---
+
+> I got extra spaces in the formatted text: 
+```xml
+<text underlined="true">
+  underlined text
+</text>
+```
+wrap your text with `<pre>`
+```xml
+<text underlined="true">
+  <pre>underlined text</pre>
+</text>
+```
