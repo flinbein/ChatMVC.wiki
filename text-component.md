@@ -1,5 +1,3 @@
-# `<text>`
-
 Displays plain text
 
 ## properties
