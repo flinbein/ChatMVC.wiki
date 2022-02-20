@@ -1,10 +1,10 @@
-`<keybind>` Displays formatted text.
+`<keybind>` A keybind identifier, to be displayed as the name of the button that is currently bound to that action.
 
 ## properties
 `<text>` can have the following properties (all optional)
 | property | description | value | example |
 | --- | --- | --- | --- |
-| keybind (required) | A keybind identifier, to be displayed as the name of the button that is currently bound to that action | see [fandom wiki](https://minecraft.fandom.com/wiki/Controls#Configurable_controls) |  ```<keybind keybind="key.inventory" />``` |
+| keybind (required) | A keybind identifier | see [fandom wiki](https://minecraft.fandom.com/wiki/Controls#Configurable_controls) |  ```<keybind keybind="key.inventory" />``` |
 | endl | Add line-break (`\n`) in the end of component | `true`, `false`| ```<keybind keybind="key.chat" endl="true"/>``` |
 | bold | Whether to render the content in bold | `true`, `false` | ```<keybind keybind="key.chat" bold="true"/>``` |
 | italic | Whether to render the content in italics | `true`, `false` | ```<keybind keybind="key.chat" italic="true"/>``` |
