@@ -16,7 +16,4 @@ Displays plain text
 | onclick | Allows for events to occur when the player clicks on text | `run:<command>`, `url:<url to open>`, `suggest:<command>`, `page:<page number>`, `copy:<text>`, empty | `<text onclick="run:/reload">[reload the server]</text>` |
 
 ## components
-| property | description |
-| --- | --- |
-| raw text | |
-| `<text>` | another text component | 
+raw text, [\<text\>](text-component)
