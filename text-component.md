@@ -1,6 +1,7 @@
-Displays plain text
+`<text>` Displays formatted text.
 
 ## properties
+`<text>` can have the following properties (all optional)
 | property | description | value | example |
 | --- | --- | --- | --- |
 | text | A string containing plain text to display directly | any text |  ```<text text="hello world" />``` |
@@ -16,4 +17,25 @@ Displays plain text
 | onclick | Allows for events to occur when the player clicks on text | `run:<command>`, `url:<url to open>`, `suggest:<command>`, `page:<page number>`, `copy:<text>`, empty | `<text onclick="run:/reload">[reload the server]</text>` |
 
 ## components
-raw text, [\<text\>](text-component)
+Tag content can includes:
+| component | description |
+| --- | --- |
+| raw text | Spaces and line breaks will collapse into a single space |
+| `<pre>` | Text which is to be presented exactly as written inside \<pre\>. No other tags allowed inside |
+| `<br/>` | Add a line break in text (carriage-return) |
+| `<space/>` | Add a space |
+| `<text>` | [See text component](text-component) |
+| `<keybind>` | [See keybind component](keybind-component) |
+| `<score>` | [See score component](score-component) |
+| `<keybind>` | [See keybind component](keybind-component) |
+| `<translatable>` | [See translatable component](translatable-component) |
+| `<selector>` | [See selector component](selector-component) |
+| `<hover-text>` | Hover event. [See hover-text tag](hover-text-tag) |
+| `<hover-item>` | Hover event. [See hover-item tag](hover-item-tag) |
+| `<hover-entity>` | Hover event. [See hover-entity tag](hover-entity-tag) |
+
+Only one hover event is allowed per content. Hover event can be placed only at the end of the content.
+
+## faq
+* What the difference between `<text text="value"/>` and `<text>value<text>`?
+  * no difference
