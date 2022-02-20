@@ -33,7 +33,7 @@ Tag content can includes:
 | `<hover-text>` | Hover event. [See hover-text tag](hover-text-tag) |
 | `<hover-item>` | Hover event. [See hover-item tag](hover-item-tag) |
 | `<hover-entity>` | Hover event. [See hover-entity tag](hover-entity-tag) |
-All content w
+
 Only one hover event is allowed per content. Hover event can be placed only at the end of the content.
 
 ## faq
